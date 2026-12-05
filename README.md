@@ -21,6 +21,7 @@ This Streamlit application provides an interactive dashboard for bioprocess desi
    ```
 
 2. Create a virtual environment and install dependencies:
+   
     **macOS / Linux**
    ```
    python3.13 -m venv venv  # Use Python 3.11-3.13
